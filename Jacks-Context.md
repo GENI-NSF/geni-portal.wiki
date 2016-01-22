@@ -11,6 +11,24 @@ These instructions are for CentOS 7.
     sudo reboot
     ```
 
+  1. Currently on CentOS 7 on APT after doing yum update we get this error trying to reboot:
+
+      ```
+      $ sudo reboot
+      Error getting authority: Error initializing authority: Error calling StartServiceByName for org.freedesktop.PolicyKit1: GDBus.Error:org.freedesktop.DBus.Error.TimedOut: Activation of org.freedesktop.PolicyKit1 timed out (g-dbus-error-quark, 20)
+      Failed to start reboot.target: Connection timed out
+      Failed to open /dev/initctl: No such device or address
+      Failed to talk to init daemon.
+      ```
+
+  1. The fix is to do the following:
+
+      ```
+      sudo yum reinstall polkit\* power
+
+      sudo reboot
+      ```
+
 1. Install required packages:
     ```
     sudo yum install -y git mercurial m2crypto python-dateutil \
