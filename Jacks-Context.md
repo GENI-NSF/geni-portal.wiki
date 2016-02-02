@@ -7,7 +7,7 @@ These instructions are for CentOS 7.
 1. Update the VM as needed:
 
     ```shell
-    sudo yum install -y sudo
+    sudo yum update -y
     sudo reboot
     ```
 
