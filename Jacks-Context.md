@@ -1,5 +1,19 @@
 # How to create a Jacks context
 
+## Update: July, 2016
+As of July 2016 the instructions below no longer work. The `geni-lib`
+dependencies have changed. Effort is underway to document the new
+installation procedure.
+
+A few new packages are now required. Among these are, or may be:
+
+* `epel-release` (because some other packages are in EPEL, not the base repo)
+* `python-requests`
+* `python-cryptography`
+
+It is likely some of the packaged dependencies noted below are no
+longer required.
+
 ## Prepare a GENI VM
 These instructions are for CentOS 7.
 
