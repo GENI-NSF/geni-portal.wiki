@@ -1,23 +1,9 @@
 # How to create a Jacks context
 
-## Update: July, 2016
-As of July 2016 the instructions below no longer work. The `geni-lib`
-dependencies have changed. Effort is underway to document the new
-installation procedure.
-
-A few new packages are now required. Among these are, or may be:
-
-* `epel-release` (because some other packages are in EPEL, not the base repo)
-* `python-requests`
-* `python-cryptography`
-
-It is likely some of the packaged dependencies noted below are no
-longer required.
-
 ## Prepare a GENI VM
 These instructions are for CentOS 7.
 
-1. Allocate a Xen VM on Apt (Utah aggregate) using the "Centos 7.1 64-bit" image. Be sure to allocate some extra memory for the VM as in this rspec:
+1. Allocate a Xen VM on Apt (Utah aggregate) using the "Centos 7.1 64-bit" image. Here is a sample RSpec:
 
     ```xml
     <rspec xmlns="http://www.geni.net/resources/rspec/3"
@@ -37,46 +23,37 @@ These instructions are for CentOS 7.
 
 1. Update the VM as needed:
 
-    ```shell
+    ```
     sudo yum update -y
     sudo reboot
     ```
 
-  1. Currently on CentOS 7 on APT after doing yum update we get this error trying to reboot:
-
-      ```
-      $ sudo reboot
-      Error getting authority: Error initializing authority: Error calling StartServiceByName for org.freedesktop.PolicyKit1: GDBus.Error:org.freedesktop.DBus.Error.TimedOut: Activation of org.freedesktop.PolicyKit1 timed out (g-dbus-error-quark, 20)
-      Failed to start reboot.target: Connection timed out
-      Failed to open /dev/initctl: No such device or address
-      Failed to talk to init daemon.
-      ```
-
-  1. The fix is to do the following:
-
-      ```
-      sudo yum reinstall polkit\* power
-
-      sudo reboot
-      ```
-
 1. Install required packages:
+
     ```
-    sudo yum install -y git mercurial m2crypto python-dateutil \
-        python-lxml pyOpenSSL xmlsec1 xmlsec1-openssl
+    sudo yum install -y git mercurial python-lxml python-requests
+    ```
+
+    geni-lib requires a newer version of cryptography, so install that
+    via pip:
+
+    ```
+    sudo yum install -y epel-release
+    sudo yum install -y python-pip python-devel libffi-devel
+    sudo pip install cryptography
     ```
 
 ##Install geni-lib
 
 1. Clone the geni-lib repository
 
-    ```shell
+    ```
     hg clone https://bitbucket.org/barnstorm/geni-lib
     ```
 
 1. Set PYTHONPATH in ~/.bashrc: Add the following line to the end of your .bashrc:
 
-    ```shell
+    ```
     cat >> ~/.bashrc << EOF
     export PYTHONPATH=~/geni-lib
     EOF
@@ -84,7 +61,7 @@ These instructions are for CentOS 7.
 
 1. Source your ~/.bashrc to get that setting:
 
-    ```shell
+    ```
     source ~/.bashrc
     ```
 
@@ -122,17 +99,15 @@ This results in the file `portal-config.son`. `jacks-context.py` uses this file 
 
 A basic run of `portal.sh` looks like this:
 
-```shell
+```
 ./portal.sh
 ```
 
 ###Expected Output
 
-The first time you ever run portal.sh you will see verbose output from omni, including raw rspecs.
+The output should look like this:
 
-After that, the output will look like this:
-
-```shell
+```
 $ ./portal.sh
 [clemson-og] Fetched Advertisement
 [gpo-og] Fetched Advertisement
@@ -145,6 +120,6 @@ $ ./portal.sh
 
 [pg-utah] Fetched Advertisement
 [pg-wall2] Fetched Advertisement
-Processing 45 advertisements
+Processing 46 advertisements
 Processing complete
 ```
