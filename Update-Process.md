@@ -231,9 +231,9 @@
     * Name it "Major.Minor[.Patch]"
     * Paste in the headings bullets from CHANGES.md for this release
     * Upload the tar file (from make dist), the RPMs, and the documentation (from make pdf)
-    1. Bump the version numbers on the develop branches
-      * _Note: Use the standard contribution process by submitting these changes via a pull request on your fork, not a direct push to the GENI-NSF repository_
-      * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch), [geni-ar](https://github.com/GENI-NSF/geni-ar)):
-        * Add a new version line to `CHANGES.md`
-        * Bump version number in `configure.ac`
-        * Bump version number in the RPM spec file (`geni-xyz.spec`)
+1. Bump the version numbers on the develop branches
+  * _Note: Use the standard contribution process by submitting these changes via a pull request on your fork, not a direct push to the GENI-NSF repository_
+  * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch), [geni-ar](https://github.com/GENI-NSF/geni-ar)):
+  * Add a new version line to `CHANGES.md`
+  * Bump version number in `configure.ac`
+  * Bump version number in the RPM spec file (`geni-xyz.spec`)
