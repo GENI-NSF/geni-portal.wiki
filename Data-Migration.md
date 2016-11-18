@@ -25,4 +25,4 @@ pg_dump --clean -U portal -h localhost portal -f portal-db-dump.sql \
 
 Then do the same for the clearinghouse database, running the find
 command in the `geni-ch` directory instead of the `geni-portal`
-directory.
+directory. (See https://github.com/GENI-NSF/geni-ch/wiki/Data-Migration)
