@@ -12,9 +12,10 @@
 1. Create a release branch for the new code changes and [name it by version](http://semver.org) (release-2.0, release-2.1, etc.)
 
         cd <geni-portal>
+        git checkout master
         git fetch upstream -p
-        git merge --ff-only upstream/develop
-        git checkout -b release-3.X develop
+        git merge --ff-only upstream/master
+        git checkout -b release-3.X master
         git push upstream release-3.X
 
         cd <geni-ch>
@@ -77,8 +78,8 @@
 1. Tag the release
 
         cd <geni-portal>
-        git checkout release-3.X
-        git tag -a v3.X -m "Release 3.X"
+        git checkout master
+        git tag -a v3.X -m "Release 3.X" master
         git push upstream --tags
 
         cd <geni-ch>
@@ -87,13 +88,6 @@
         git push upstream --tags
 
 1. Merge any fixes made on the release branch back on to `develop`
-
-        cd <geni-portal>
-        git checkout develop
-        git fetch upstream -p
-        git merge --ff-only upstream/develop
-        git merge --no-ff release-3.X
-        # Fix merge conflicts, if any
 
         cd <geni-ch>
         git checkout develop
@@ -104,11 +98,6 @@
 
 1. Merge release branch on to master
 
-        cd <geni-portal>
-        git checkout master
-        git merge --ff-only upstream/master
-        git merge --no-ff release-3.X
-
         cd <geni-ch>
         git checkout master
         git merge --ff-only upstream/master
@@ -116,16 +105,10 @@
 
 1. Delete the release branch
 
-        cd <geni-portal>
-        git branch -d release-3.X
         cd <geni-ch>
         git branch -d release-2.X
 
 1. Push to GitHub
-
-        cd <geni-portal>
-        git push upstream master develop
-        git push upstream :release-3.X
 
         cd <geni-ch>
         git push upstream master develop
