@@ -43,7 +43,7 @@ These instructions are for CentOS 7.
     sudo pip install cryptography
     ```
 
-##Install geni-lib
+## Install geni-lib
 
 1. Clone the geni-lib repository
 
@@ -65,7 +65,7 @@ These instructions are for CentOS 7.
     source ~/.bashrc
     ```
 
-##Install jacks-context
+## Install jacks-context
 
 1. Clone the jacks-context repository
 
@@ -73,7 +73,7 @@ These instructions are for CentOS 7.
     git clone https://github.com/Jacks-GENI/jacks-context.git
     ```
 
-##Configure jacks-context
+## Configure jacks-context
 
 1. Copy your portal certificate & key onto your VM in a location of your choosing
 1. Create a config.py in jacks-context based on geni-lib/samples/example_config.py. See  [geni-lib configuration instructions](http://groups.geni.net/geni/wiki/HowTo/SetupGENILIB#Configuregeni-lib).
@@ -88,7 +88,7 @@ These instructions are for CentOS 7.
   1. portal.key - the location of your portal key, can be same file as certificate if using a combined file
   1. Remove the `default=True` argument from the `context.addUser` call
 
-##Run portal.sh
+## Run portal.sh
 The script `portal.sh` runs `make-portal-config` followed by `jacks-context.py`.
 
 `make-portal-config` uses `portal-template.son` as input, and adds information to it from two sources:
@@ -104,7 +104,7 @@ A basic run of `portal.sh` looks like this:
 ./portal.sh
 ```
 
-###Expected Output
+### Expected Output
 
 The output should look like this:
 
