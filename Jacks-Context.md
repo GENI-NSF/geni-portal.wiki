@@ -28,44 +28,47 @@ These instructions are for CentOS 7.
     sudo reboot
     ```
 
-1. Install required packages:
-
-    ```
-    sudo yum install -y git mercurial python-lxml python-requests
-    ```
-
-    geni-lib requires a newer version of cryptography, so install that
-    via pip:
-
-    ```
-    sudo yum install -y epel-release
-    sudo yum install -y python-pip python-devel libffi-devel
-    sudo pip install cryptography
-    ```
-
 ## Install geni-lib
 
-1. Clone the geni-lib repository
+These instructions are based on the
+[geni-lib installation documentation](http://geni-lib.readthedocs.io/en/latest/intro/install.html).
 
-    ```
-    hg clone https://bitbucket.org/barnstorm/geni-lib
-    ```
+### Install dependencies
 
-1. Set PYTHONPATH in ~/.bashrc: Add the following line to the end of your .bashrc:
+```
+sudo yum install -y mercurial python-lxml python-requests
+```
 
-    ```
-    cat >> ~/.bashrc << EOF
-    export PYTHONPATH=~/geni-lib
-    EOF
-    ```
+geni-lib requires a newer version of cryptography, so install that
+via pip:
 
-1. Source your ~/.bashrc to get that setting:
+```
+sudo yum install -y epel-release
+sudo yum install -y python-pip python-devel libffi-devel
+sudo pip install cryptography
+```
 
-    ```
-    source ~/.bashrc
-    ```
+### Get geni-lib
+
+```
+hg clone https://bitbucket.org/barnstorm/geni-lib
+```
+
+### Install
+
+```
+cd geni-lib
+hg update -C 0.9-DEV
+pip install .
+```
 
 ## Install jacks-context
+
+1. Install git
+
+    ```
+    sudo yum install -y git
+    ```
 
 1. Clone the jacks-context repository
 
