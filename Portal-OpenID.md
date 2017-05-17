@@ -1,20 +1,20 @@
-[[PageOutline]]
+# Overview
 
-= Overview =
-The GENI Experimenter Portal can act as an [http://openid.net OpenID] 2.0 identity provider. This allows other GENI experimenter tools to be OpenID relying parties and receive authentication services and metadata from the GENI Experimenter Portal via the OpenID protocol.
+The GENI Experimenter Portal can act as an [OpenID](http://openid.net) 2.0 identity provider. This allows other GENI experimenter tools to be OpenID relying parties and receive authentication services and metadata from the GENI Experimenter Portal via the OpenID protocol.
 
-GENI users can use their GENI OpenID URL to request authentication from the GENI Experimenter Portal on any OpenID relying party. The user's GENI OpenID URL can be found on the [https://portal.geni.net/secure/profile.php profile page of the GENI Experimenter Portal].
+GENI users can use their GENI OpenID URL to request authentication from the GENI Experimenter Portal on any OpenID relying party. The user's GENI OpenID URL can be found on the [profile page of the GENI Experimenter Portal](https://portal.geni.net/secure/profile.php).
 
-= Simple Registration =
-The GENI Portal shares two attributes via [http://openid.net/specs/openid-simple-registration-extension-1_0.html OpenID Simple Registration Extension] to all relying parties.
+# Simple Registration
+
+The GENI Portal shares two attributes via [OpenID Simple Registration Extension](http://openid.net/specs/openid-simple-registration-extension-1_0.html) to all relying parties.
 
 || '''Property''' || '''Type''' || '''Description''' ||
 || `nickname` || String || The authenticated user's GENI username. ||
 || `email` || String || The authenticated user's email address. ||
-[[BR]]
 
-= Attribute Exchange =
-The following properties are shared by the GENI Portal via [http://openid.net/specs/openid-attribute-exchange-1_0.html OpenID Attribute Exchange (AX)] upon request from relying parties.
+# Attribute Exchange
+
+The following properties are shared by the GENI Portal via [OpenID Attribute Exchange (AX)](http://openid.net/specs/openid-attribute-exchange-1_0.html) upon request from relying parties.
 
 || '''Property''' || '''Type''' || '''Description''' ||
 || `http://geni.net/projects` || Array of strings || Each element (string) in the array is the concatenation of the project UUID, a vertical bar character, and the project name.[[BR]][[BR]]In general: "PROJECT_UUID|PROJECT_NAME"[[BR]][[BR]]For example: "fc3593d5-72bc-4879-89fc-83fc2a15a56e|myproject" ||
@@ -24,17 +24,16 @@ The following properties are shared by the GENI Portal via [http://openid.net/sp
 || `http://geni.net/wimax/username` || Array of strings || The authenticated user's WiMAX username, if they have one. The array will have at most one value. This attribute will not be present if the user does not have a WiMAX account. ||
 || `http://geni.net/irods/username` || Array of strings || The authenticated user's iRODS username, if they have one. The array will have at most one value. This attribute will not be present if the user does not have an iRODS account. ||
 || `http://geni.net/irods/zone` || Array of strings || The authenticated user's iRODS zone, if they have one. The array will have at most one value. This attribute will not be present if the user does not have an iRODS account. ||
-[[BR]]
 
-= Relying parties =
+# Relying parties
+
 The following systems are known to be integrated with the GENI Portal OpenID identity provider:
- * [http://igplc.cs.princeton.edu:8080 GENI Experiment Engine (GEE)]
- * [http://witestlab.poly.edu/respond/sites/witest/ NYU WITest Lab]
- * [http://labwiki.casa.umass.edu LabWiki]
- * [https://geni.orbit-lab.org Rutgers ORBIT Lab]
+ * [GENI Experiment Engine (GEE)](http://igplc.cs.princeton.edu:8080)
+ * [NYU WITest Lab](http://witestlab.poly.edu/respond/sites/witest/)
+ * [LabWiki](http://labwiki.casa.umass.edu)
+ * [Rutgers ORBIT Lab](https://geni.orbit-lab.org)
 
-= Resources =
+# Resources
  * OpenID web site: http://openid.net/
  * OpenID 2.0 libraries: http://openid.net/developers/libraries/obsolete/
- * [http://trac.gpolab.bbn.com/proto-ch/query?status=accepted&status=assigned&status=new&status=reopened&component=openid&order=priority&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component Known issues]
  * OpenID Library used by GENI Portal: https://github.com/openid/php-openid
