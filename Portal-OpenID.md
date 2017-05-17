@@ -8,22 +8,24 @@ GENI users can use their GENI OpenID URL to request authentication from the GENI
 
 The GENI Portal shares two attributes via [OpenID Simple Registration Extension](http://openid.net/specs/openid-simple-registration-extension-1_0.html) to all relying parties.
 
-|| '''Property''' || '''Type''' || '''Description''' ||
-|| `nickname` || String || The authenticated user's GENI username. ||
-|| `email` || String || The authenticated user's email address. ||
+| Property | Type | Description |
+| -------- | ---- | ----------- |
+| `nickname` | String | The authenticated user's GENI username. |
+| `email` | String | The authenticated user's email address. |
 
 # Attribute Exchange
 
 The following properties are shared by the GENI Portal via [OpenID Attribute Exchange (AX)](http://openid.net/specs/openid-attribute-exchange-1_0.html) upon request from relying parties.
 
-|| '''Property''' || '''Type''' || '''Description''' ||
-|| `http://geni.net/projects` || Array of strings || Each element (string) in the array is the concatenation of the project UUID, a vertical bar character, and the project name.[[BR]][[BR]]In general: "PROJECT_UUID|PROJECT_NAME"[[BR]][[BR]]For example: "fc3593d5-72bc-4879-89fc-83fc2a15a56e|myproject" ||
-|| `http://geni.net/slices` || Array of strings || Each element (string) in the array is the concatenation of the slice UUID, a vertical bar character, the slice's parent project UUID, a vertical bar character, and the slice name. The slice's parent project UUID will match one of the UUIDs in the array returned in the `http://geni.net/projects` attribute.[[BR]][[BR]]In general: "SLICE_UUID|PROJECT_UUID|SLICE_NAME"[[BR]][[BR]]For example: "430775ab-a58e-4c22-8d16-89dad95ea3bd|fc3593d5-72bc-4879-89fc-83fc2a15a56e|myslice" ||
-|| `http://geni.net/user/urn` || Array of strings || The authenticated user's GENI URN, ''with '|' substituted for '+'.''  The array will have at most one value.[[BR]][[BR]]For example: "urn:publicid:IDN|www.example.com|user|jpublic" [[BR]]      (where the real URN is "urn:publicid:IDN+www.example.com+user+jpublic") [[BR]] ||
-|| `http://geni.net/user/prettyname` || Array of strings || A version of the authenticated user's name suitable for display in a UI. This is usually "Firstname Lastname" if available. If the user's name is not available, the email address is used as a substitute. The array will have at most one value. ||
-|| `http://geni.net/wimax/username` || Array of strings || The authenticated user's WiMAX username, if they have one. The array will have at most one value. This attribute will not be present if the user does not have a WiMAX account. ||
-|| `http://geni.net/irods/username` || Array of strings || The authenticated user's iRODS username, if they have one. The array will have at most one value. This attribute will not be present if the user does not have an iRODS account. ||
-|| `http://geni.net/irods/zone` || Array of strings || The authenticated user's iRODS zone, if they have one. The array will have at most one value. This attribute will not be present if the user does not have an iRODS account. ||
+| Property | Type | Description |
+| -------- | ---- | ----------- |
+| `http://geni.net/projects` | Array of strings | Each element (string) in the array is the concatenation of the project UUID, a vertical bar character, and the project name. In general: "PROJECT_UUID\|PROJECT_NAME" For example: "fc3593d5-72bc-4879-89fc-83fc2a15a56e|myproject" |
+| `http://geni.net/slices` | Array of strings | Each element (string) in the array is the concatenation of the slice UUID, a vertical bar character, the slice's parent project UUID, a vertical bar character, and the slice name. The slice's parent project UUID will match one of the UUIDs in the array returned in the `http://geni.net/projects` attribute. In general: "SLICE_UUID\|PROJECT_UUID\|SLICE_NAME". For example: "430775ab-a58e-4c22-8d16-89dad95ea3bd\|fc3593d5-72bc-4879-89fc-83fc2a15a56e\|myslice" |
+| `http://geni.net/user/urn` | Array of strings | The authenticated user's GENI URN, ''with '\|' substituted for '+'.''  The array will have at most one value. For example: "urn:publicid:IDN\|www.example.com\|user\|jpublic" (where the real URN is "urn:publicid:IDN+www.example.com+user+jpublic") |
+| `http://geni.net/user/prettyname` | Array of strings | A version of the authenticated user's name suitable for display in a UI. This is usually "Firstname Lastname" if available. If the user's name is not available, the email address is used as a substitute. The array will have at most one value. |
+| `http://geni.net/wimax/username` | Array of strings | The authenticated user's WiMAX username, if they have one. The array will have at most one value. This attribute will not be present if the user does not have a WiMAX account. |
+| `http://geni.net/irods/username` | Array of strings | The authenticated user's iRODS username, if they have one. The array will have at most one value. This attribute will not be present if the user does not have an iRODS account. |
+| `http://geni.net/irods/zone` | Array of strings | The authenticated user's iRODS zone, if they have one. The array will have at most one value. This attribute will not be present if the user does not have an iRODS account. |
 
 # Relying parties
 
