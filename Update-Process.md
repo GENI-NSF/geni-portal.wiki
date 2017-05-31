@@ -1,3 +1,10 @@
+# Overview
+
+1. [Schedule Update](#schedule-update)
+2. [Create Release](#create-release)
+3. [Update](#update)
+4. [Notify Others](#notify-others)
+
 # Schedule Update
 
 1. Check the [GMOC Calendar](http://tick.globalnoc.iu.edu/public_tools/cals/public/gmoc/www/month.php?cal[]=Scheduled) for conflicts
