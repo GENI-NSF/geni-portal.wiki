@@ -1,3 +1,5 @@
+# Schedule Update
+
 1. Check the [GMOC Calendar](http://tick.globalnoc.iu.edu/public_tools/cals/public/gmoc/www/month.php?cal[]=Scheduled) for conflicts
 1. <a href="mailto:gmoc@grnoc.iu.edu?cc=gpo-infra@geni.net,gpo-sw-dev@geni.net,help@geni.net,gpo-expt-support@geni.net">Email GMOC notifying them that we intend to use our maintenance window</a>
   - Include the GMOC ticket number from the appropriate maintenance event on the GMOC calendar (see above)
@@ -6,6 +8,8 @@
 
         sudo geni-manage-maintenance --set-alert \
             "The GENI Portal and Clearinghouse will be down for maintenance on Wednesday, September 11, 2016 at 2:00 p.m. UTC"
+
+# Create Release
 
 1. Update `geni-portal`, `geni-ch`, and `geni-ar` issues and pull requests so they are appropriately targeted for this milestone and closed
 1. Ensure all feature branches are merged to `develop` with all changes described in the `CHANGES.md` file
@@ -65,16 +69,15 @@
         psql -U portal -h localhost -f add-dev-signer.sql portal
         ```
 
-  - Test basic portal functions after import
+   * Test basic portal functions after import
 1. Apply release branch to staging clearinghouse
- - rsync the release branches to the staging host(s)
- - Follow any update instructions in the CHANGES.md files.
+   * rsync the release branches to the staging host(s)
+   * Follow any update instructions in the CHANGES.md files.
 1. Test the pending changes on the staging system
 1. Any required changes should be made to
    the [release branch(es)](http://nvie.com/posts/a-successful-git-branching-model/#release-branches)
- - These changes will be merged into develop later in the process
+   * These changes will be merged into develop later in the process
 1. Updates are to be applied only during the weekly maintenance window: Wednesday 10am ET - 12pm ET
-1. Release window starts here...
 1. Tag the release
 
         cd <geni-portal>
@@ -113,6 +116,31 @@
         cd <geni-ch>
         git push upstream master develop
         git push upstream :release-2.X
+
+1. Update GitHub milestones:
+  * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch))
+    * Close the current milestone
+    * Create a new milestone for the next release
+1. Create distribution tar files and build RPMs
+  * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch)):
+    * Create a distribution tar file using `make dist`
+    * Create both RPM and SRPM packages following instructions in `README-packaging.md`
+1. Create a GitHub release, upload the tar file and RPMs
+  * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch)):
+    * Create a release (Releases; Draft a new release)
+    * Use the current tag
+    * Name it "Major.Minor[.Patch]"
+    * Paste in the headings bullets from CHANGES.md for this release
+    * Upload the tar file (from make dist), the RPMs, and the documentation (from make pdf)
+1. Bump the version numbers on the develop branches
+  * _Note: Use the standard contribution process by submitting these changes via a pull request on your fork, not a direct push to the GENI-NSF repository_
+  * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch)):
+  * Add a new version line to `CHANGES.md`
+  * Bump version number in `configure.ac`
+  * Bump version number in the RPM spec file (`geni-xyz.spec`)
+  * Update `INSTALL-centos.md` to reflect new RPM URL
+
+# Update
 
 1. Set maintenance mode on the portal to prevent users from accessing the portal & clearinghouse during upgrade
 
@@ -192,31 +220,11 @@
 
         sudo geni-manage-maintenance --clear-outage
 
+# Notify Others
+
 1. <a href="mailto:gmoc@grnoc.iu.edu?cc=gpo-infra@geni.net,gpo-sw-dev@geni.net,help@geni.net,gpo-expt-support@geni.net">Email GMOC that maintenance is complete</a>
 1. Notify the ORBIT Lab via problems@orbit-lab.org that the portal host
    was rebooted and they should remove cached OpenID nonces on by running
    the following command on their host:
 
         rm /tmp/mod_auth_openid.db
-
-1. Update GitHub milestones:
-  * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch), [geni-ar](https://github.com/GENI-NSF/geni-ar))
-    * Close the current milestone
-    * Create a new milestone for the next release
-1. Create distribution tar files and build RPMs
-  * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch), [geni-ar](https://github.com/GENI-NSF/geni-ar)):
-    * Create a distribution tar file using `make dist`
-    * Create both RPM and SRPM packages following instructions in `README-packaging.md`
-1. Create a GitHub release, upload the tar file and RPMs
-  * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch), [geni-ar](https://github.com/GENI-NSF/geni-ar)):
-    * Create a release (Releases; Draft a new release)
-    * Use the current tag
-    * Name it "Major.Minor[.Patch]"
-    * Paste in the headings bullets from CHANGES.md for this release
-    * Upload the tar file (from make dist), the RPMs, and the documentation (from make pdf)
-1. Bump the version numbers on the develop branches
-  * _Note: Use the standard contribution process by submitting these changes via a pull request on your fork, not a direct push to the GENI-NSF repository_
-  * For each package in the release ([geni-portal](https://github.com/GENI-NSF/geni-portal), [geni-ch](https://github.com/GENI-NSF/geni-ch), [geni-ar](https://github.com/GENI-NSF/geni-ar)):
-  * Add a new version line to `CHANGES.md`
-  * Bump version number in `configure.ac`
-  * Bump version number in the RPM spec file (`geni-xyz.spec`)
