@@ -94,12 +94,12 @@ pip install .
 ## Run portal.sh
 The script `portal.sh` runs `make-portal-config` followed by `jacks-context.py`.
 
-`make-portal-config` uses `portal-template.son` as input, and adds information to it from two sources:
+`make-portal-config` uses `portal-template.json` as input, and adds information to it from two sources:
 
 1. A GENI Service Registry, typically from ch.geni.net (https://ch.geni.net:8444/SR)
 1. The ExoGENI Image Repository (http://geni.renci.org:15080/registry/)
 
-This results in the file `portal-config.son`. `jacks-context.py` uses this file as input to produce a context file, `jacks-context.json`, appropriate for the GENI portal.
+This results in the file `portal-config.json`. `jacks-context.py` uses this file as input to produce a context file, `jacks-context.json`, appropriate for the GENI portal.
 
 A basic run of `portal.sh` looks like this:
 
