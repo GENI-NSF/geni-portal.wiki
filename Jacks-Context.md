@@ -87,9 +87,9 @@ pip install .
     ```
 
 1. Edit config.py to update the following fields (the rest of the fields are not used by jacks-context):
-  1. portal.cert - the location of your portal certificate
-  1. portal.key - the location of your portal key, can be same file as certificate if using a combined file
-  1. Remove the `default=True` argument from the `context.addUser` call
+   1. portal.cert - the location of your portal certificate
+   1. portal.key - the location of your portal key, can be same file as certificate if using a combined file
+   1. Remove the `default=True` argument from the `context.addUser` call
 
 ## Run portal.sh
 The script `portal.sh` runs `make-portal-config` followed by `jacks-context.py`.
