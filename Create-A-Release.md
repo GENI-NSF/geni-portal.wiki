@@ -8,12 +8,12 @@
 1. [Test the pending changes on a staging system](https://github.com/GENI-NSF/geni-portal/wiki/Testing)
 1. Tag the release using [semantic versioning](http://semver.org)
 
-       ```shell
-       cd <geni-portal>
-       git checkout master
-       git tag -a v3.X -m "Release 3.X" master
-       git push upstream --tags
-       ```
+   ```shell
+   cd <geni-portal>
+   git checkout master
+   git tag -a v3.X -m "Release 3.X" master
+   git push upstream --tags
+   ```
 
 1. Update GitHub [milestones](https://github.com/GENI-NSF/geni-portal/milestones)
    * Close the current milestone
