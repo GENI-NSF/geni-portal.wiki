@@ -54,12 +54,12 @@ Wisconsin Instageni (To be Scheduled)
 
 ### <a name="VTS"></a> Instageni Racks deferred until 5/1/2019
 
-University of Washington Instageni (To be Scheduled - Early May 2019)
+* University of Washington Instageni (To be Scheduled - Early May 2019)
 
-Clemson Instageni (To be Scheduled - Early May 2019)
+* Clemson Instageni (To be Scheduled - Early May 2019)
 
-University or Kentucky PKS2 Instageni (To be Scheduled - Early May 2019) 
+* University or Kentucky PKS2 Instageni (To be Scheduled - Early May 2019) 
 
-NPS Instageni (To be Scheduled - Early May 2019)
+* NPS Instageni (To be Scheduled - Early May 2019)
 
-GPO Instageni (To be Scheduled - Early May 2019)
+* GPO Instageni (To be Scheduled - Early May 2019)
