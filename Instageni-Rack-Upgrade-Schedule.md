@@ -52,6 +52,8 @@ University of Tennessee at Chattanooga Instageni (To be Scheduled)
 
 Wisconsin Instageni (To be Scheduled)
 
+### <a name="VTS"></a> Instageni Racks deferred until 5/1/2019
+
 University of Washington Instageni (To be Scheduled - Early May 2019)
 
 Clemson Instageni (To be Scheduled - Early May 2019)
