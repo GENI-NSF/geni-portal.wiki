@@ -4,9 +4,9 @@ University of Colorado Instageni (In Progress)
 
 Virginia Tech University Instageni (In Progress)
 
-Kentucky MCV Instageni (2/18/2019 - 2/22/2019)
+Kentucky MCV Instageni (In Progress)
 
-Kettering Instageni (2/18/2019 - 2/22/2019)
+Kettering Instageni (In Progress)
 
 Hawaii Instageni (2/25/2019 - 3/01/2019)
 
