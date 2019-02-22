@@ -1,5 +1,3 @@
-Ohio State University (In Progress)
-
 University of Colorado Instageni (In Progress)
 
 Virginia Tech University Instageni (In Progress)
