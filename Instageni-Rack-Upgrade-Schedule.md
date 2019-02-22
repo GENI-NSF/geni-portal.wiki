@@ -6,56 +6,61 @@ Virginia Tech University Instageni (In Progress)
 
 Hawaii Instageni (2/25/2019 - 3/01/2019)
 
-UCSD(University of California , San Diego) Instageni (2/25/2019 - 3/01/2019)
+UCSD(University of California, San Diego) Instageni (2/25/2019 - 3/01/2019)
+
+MOXI Instageni (2/25/2019 - 3/01/2019)
 
 MetroDatacenter Instageni (3/04/2019 - 3/08/2019)
 
-CaseWestern Instageni (To be Scheduled)
+University of Michigan Instageni (3/04/2019 - 3/08/2019)
 
-CENIC Instageni (To be Scheduled)
+Rutgers Instageni (3/04/2019 - 3/08/2019)
 
-Cornell Instageni (To be Scheduled)
+Nysernet Instageni (3/11/2019 - 3/15/2019)
 
-Georgia Tech Instageni (To be Scheduled)
+Northwestern Instageni (3/11/2019 - 3/15/2019)
 
-Illinois Instageni (To be Scheduled)
+Wisconsin Instageni (3/11/2019 - 3/15/2019)
 
-Kansas Instageni (To be Scheduled)
+UCLA INstageni (3/18/2019 - 3/22/2019)
 
-Kentucky Instageni (To be Scheduled)
+MAX Instageni (3/18/2019 - 3/22/2019)
 
-MAX Instageni (To be Scheduled)
+UMKC INstageni (3/18/2019 - 3/22/2019)
 
-Missouri Instageni (To be Scheduled)
+CaseWestern Instageni (3/25/2019 - 3/29/2019)
 
-MOXI Instageni (To be Scheduled)
+Illinois Instageni (3/25/2019 - 3/29/2019)
 
-Northwestern Instageni (To be Scheduled)
+Stanford Instageni (3/25/2019 - 3/29/2019)
 
-Nysernet Instageni (To be Scheduled)
+CENIC Instageni (4/1/2019 - 4/5/2019)
 
-NYU Instageni (To be Scheduled)
+Missouri Instageni (4/1/2019 - 4/5/2019)
 
-Rutgers Instageni (To be Scheduled)
+Kentucky Instageni (4/1/2019 - 4/5/2019)
 
-UCLA INstageni (To be Scheduled)
+University of Tennessee at Chattanooga Instageni (4/8/2019 - 4/12/2019)
 
-UMKC INstageni (To be Scheduled)
+Cornell Instageni (4/8/2019 - 4/12/2019)
 
-University of Michigan Instageni (To be Scheduled)
+NYU Instageni (4/8/2019 - 4/12/2019)
 
-University of Tennessee at Chattanooga Instageni (To be Scheduled)
+University of Chicago (4/15/2019 - 4/19/2019)
 
-Wisconsin Instageni (To be Scheduled)
+Kansas Instageni (4/15/2019 - 4/19/2019)
+
+Georgia Tech Instageni (4/15/2019 - 4/19/2019)
+
 
 ### <a name="VTS"></a> Instageni Racks deferred until 5/1/2019
 
-* University of Washington Instageni (To be Scheduled - Early May 2019)
+* University of Washington Instageni (5/6/2019 - 5/10/2019)
 
-* Clemson Instageni (To be Scheduled - Early May 2019)
+* Clemson Instageni (5/6/2019 - 5/10/2019)
 
-* University or Kentucky PKS2 Instageni (To be Scheduled - Early May 2019) 
+* University or Kentucky PKS2 Instageni (5/6/2019 - 5/10/2019) 
 
-* NPS Instageni (To be Scheduled - Early May 2019)
+* NPS Instageni (5/6/2019 - 5/10/2019)
 
-* GPO Instageni (To be Scheduled - Early May 2019)
+* GPO Instageni (5/6/2019 - 5/10/2019)
