@@ -2,11 +2,11 @@ University of Colorado Instageni (In Progress)
 
 Virginia Tech University Instageni (In Progress)
 
+MOXI Instageni (In Progress)
+
 Hawaii Instageni (2/25/2019 - 3/01/2019)
 
 UCSD(University of California, San Diego) Instageni (2/25/2019 - 3/01/2019)
-
-MOXI Instageni (2/25/2019 - 3/01/2019)
 
 MetroDatacenter Instageni (3/04/2019 - 3/08/2019)
 
