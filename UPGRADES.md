@@ -1,6 +1,6 @@
 Hello GENI Users / Instructors / Faculty using GENI/ other researchers using GENI,
 
- This email is to inform all GENI users about the ongoing task of a software upgrade of the Instageni Infrastructure in GENI. We currently have 41 Instageni Racks in GENI. Most of them have been running on an old software version that require an upgrade. Unfortunately we are required to delete and rebuild each rack software as a part of this upgrade. Keeping that in mind, we had begun this process with the least impacted racks and have completed them and made available for GENI use. The list of upgraded racks that are available for use ( approx 7 racks)  are listed at
+ This email is to inform all GENI users about the ongoing task of a software upgrade of the Instageni Infrastructure in GENI. We currently have 41 Instageni Racks in GENI. Most of them have been running on an old software version that require an upgrade. Unfortunately we are required to delete and rebuild each rack software as a part of this upgrade. Keeping that in mind, we had begun this process with the least impacted racks and have completed them and made available for GENI use. The list of upgraded racks that are available for use  are listed at
 
 https://github.com/GENI-NSF/geni-portal/wiki/Instageni-Rack-Upgrade-Competed-and-Safe-to-use
 
@@ -17,5 +17,7 @@ If you have an experiment/slice for which you require additional time to migrate
 As more racks are upgraded/rebuilt users should have more flexibility to move(or create) their experiments.
 
 NOTE: Experiments once deleted either administratively by us or by you cannot be restored. You as a user are responsible to save the state/setup of your experiment.
+
+You can also use the Geni Monitoring site at https://flsmonitor.fed4fire.eu/genitests to find a suitable Instageni Rack for your use.
 
 Thank you for your co-operation.
