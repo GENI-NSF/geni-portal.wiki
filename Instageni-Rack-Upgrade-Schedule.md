@@ -1,11 +1,5 @@
 University of Colorado Instageni (In Progress)
 
-Virginia Tech University Instageni (In Progress)
-
-Hawaii Instageni (In Progress)
-
-UCSD(University of California, San Diego) Instageni (In Progress)
-
 MetroDatacenter Instageni (3/03/2019 - 3/08/2019)
 
 University of Michigan Instageni (3/03/2019 - 3/08/2019)
