@@ -12,7 +12,7 @@ Northwestern Instageni (3/10/2019 - 3/15/2019)
 
 Wisconsin Instageni (3/10/2019 - 3/15/2019)
 
-UCLA INstageni (3/17/2019 - 3/22/2019)
+UCLA INstageni (3/10/2019 - 3/15/2019)
 
 MAX Instageni (3/17/2019 - 3/22/2019)
 
