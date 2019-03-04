@@ -1,10 +1,10 @@
 University of Colorado Instageni (In Progress)
 
-MetroDatacenter Instageni (3/03/2019 - 3/08/2019)
+MetroDatacenter Instageni (In Progress)
 
-University of Michigan Instageni (3/03/2019 - 3/08/2019)
+University of Michigan Instageni (In Progress)
 
-Rutgers Instageni (3/03/2019 - 3/08/2019)
+Rutgers Instageni (In Progress)
 
 Nysernet Instageni (3/10/2019 - 3/15/2019)
 
