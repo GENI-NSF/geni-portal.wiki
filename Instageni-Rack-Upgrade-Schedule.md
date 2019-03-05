@@ -1,7 +1,5 @@
 University of Colorado Instageni (In Progress)
 
-University of Michigan Instageni (In Progress)
-
 Nysernet Instageni (3/10/2019 - 3/15/2019)
 
 Northwestern Instageni (3/10/2019 - 3/15/2019)
