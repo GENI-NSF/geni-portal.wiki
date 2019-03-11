@@ -1,13 +1,5 @@
 University of Colorado Instageni (In Progress)
 
-Nysernet Instageni (In Progress)
-
-Northwestern Instageni (In Progress)
-
-Wisconsin Instageni (In Progress)
-
-UCLA INstageni (In Progress)
-
 MAX Instageni (3/17/2019 - 3/22/2019)
 
 UMKC INstageni (3/17/2019 - 3/22/2019)
