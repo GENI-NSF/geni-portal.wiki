@@ -1,12 +1,12 @@
 University of Colorado Instageni (In Progress)
 
-MAX Instageni (3/17/2019 - 3/22/2019)
+MAX Instageni (In Progress)
 
-UMKC INstageni (3/17/2019 - 3/22/2019)
+UMKC INstageni (In Progress)
 
-CaseWestern Instageni (3/17/2019 - 3/22/2019)
+CaseWestern Instageni (In Progress)
 
-Illinois Instageni (3/17/2019 - 3/22/2019)
+Illinois Instageni (In Progress)
 
 Stanford Instageni (3/24/2019 - 3/29/2019)
 
