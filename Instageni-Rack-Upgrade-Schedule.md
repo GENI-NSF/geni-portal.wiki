@@ -1,11 +1,5 @@
 University of Colorado Instageni (In Progress)
 
-MAX Instageni (In Progress)
-
-UMKC INstageni (In Progress)
-
-CaseWestern Instageni (In Progress)
-
 Illinois Instageni (In Progress)
 
 Stanford Instageni (3/24/2019 - 3/29/2019)
