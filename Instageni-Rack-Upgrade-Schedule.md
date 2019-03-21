@@ -1,7 +1,5 @@
 University of Colorado Instageni (In Progress)
 
-Illinois Instageni (In Progress)
-
 Stanford Instageni (3/24/2019 - 3/29/2019)
 
 CENIC Instageni (3/24/2019 - 3/29/2019)
