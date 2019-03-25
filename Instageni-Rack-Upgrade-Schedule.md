@@ -1,11 +1,5 @@
 University of Colorado Instageni (In Progress)
 
-Stanford Instageni (In Progress)
-
-CENIC Instageni (In Progress)
-
-Missouri Instageni (In Progress)
-
 Kentucky Instageni (In Progress)
 
 University of Tennessee at Chattanooga Instageni (3/31/2019 - 4/05/2019)
