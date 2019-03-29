@@ -12,7 +12,7 @@ Georgia Tech Instageni (3/31/2019 - 4/05/2019)
 
 University of Chicago (3/31/2019 - 4/05/2019)
 
-Kansas Instageni (3/31/2019 - 4/05/2019)
+Kansas Instageni (4/07/2019 - 4/12/2019)
 
 
 
