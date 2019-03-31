@@ -1,12 +1,12 @@
 University of Colorado Instageni (In Progress)
 
-University of Tennessee at Chattanooga Instageni (3/31/2019 - 4/05/2019)
+University of Tennessee at Chattanooga Instageni (In Progress)
 
-Cornell Instageni (3/31/2019 - 4/05/2019)
+Cornell Instageni (In Progress)
 
-NYU Instageni (3/31/2019 - 4/05/2019)
+NYU Instageni (In Progress)
 
-Georgia Tech Instageni (3/31/2019 - 4/05/2019) 
+Georgia Tech Instageni (In Progress) 
 
 University of Chicago (3/31/2019 - 4/05/2019)
 
