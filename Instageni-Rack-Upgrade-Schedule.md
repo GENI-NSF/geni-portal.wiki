@@ -1,7 +1,5 @@
 University of Colorado Instageni (In Progress)
 
-University of Chicago (In Progress) 
-
 Kansas Instageni (4/07/2019 - 4/12/2019)
 
 
