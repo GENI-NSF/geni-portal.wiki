@@ -64,5 +64,6 @@ NYU Instageni
 
 Georgia Tech Instageni 
 
+University of Chicago
 
 NOTE: VTS racks that will not be touched until 5/1/2019 can be used until that time. These are mentioned on the bottom of the page at https://github.com/GENI-NSF/geni-portal/wiki/Instageni-Rack-Upgrade-Schedule#VTS 
