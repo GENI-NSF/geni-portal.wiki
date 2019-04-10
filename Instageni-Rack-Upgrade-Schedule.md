@@ -1,6 +1,6 @@
 University of Colorado Instageni (In Progress)
 
-Kansas Instageni (4/07/2019 - 4/12/2019)
+Kansas Instageni (In Progress)
 
 
 
