@@ -1,9 +1,5 @@
 University of Colorado Instageni (In Progress)
 
-Kansas Instageni (In Progress)
-
-
-
 ### <a name="VTS"></a> Instageni Racks deferred until 5/1/2019
 
 * University of Washington Instageni (5/6/2019 - 5/10/2019)
