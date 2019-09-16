@@ -2,7 +2,7 @@ GENI Portal Login will be undergoing a critical software update that will affect
  
 The maintenance window is currently scheduled for 
 
-September 18, 2019 starting from 00:01am Eastern until 11:59pm Eastern 
+**September 18, 2019 starting from 00:01am Eastern until 11:59pm Eastern **
 
 We would appreciate if you try out your GENI Portal login during this time and report to us back if it worked or failed. We would  appreciate if you send us back the following information regardless of your login outcome 
 
