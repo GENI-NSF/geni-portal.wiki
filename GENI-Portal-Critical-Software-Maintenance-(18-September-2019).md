@@ -6,8 +6,8 @@ The maintenance window is currently scheduled for
 
 We would appreciate if you try out your GENI Portal login during this time and report to us back if it worked or failed. We would  appreciate if you send us back the following information regardless of your login outcome 
 
-a. Name
-b. Email address
-c. University/ Institution you are associated with
-d. GENI Project Name
-e. Did the GENI Portal login work?
+* Name
+* Email address
+* University/ Institution you are associated with
+* GENI Project Name
+* Did the GENI Portal login work?
