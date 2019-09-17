@@ -1,13 +1,16 @@
-GENI Portal Login will be undergoing a critical software update that will affect all future GENI Logins. Some campus Logins may or may not work with this change. To identify which campuses work and which campuses do not, we require GENI Users belonging to all Institutions except **NCSA** to login to the GENI Portal during this maintenance window. Based on your input, we will try to work the failed institutions before we make this change permanent in the coming months.
- 
-The maintenance window is currently scheduled for 
+*** IMPORTANT NOTICE ***
 
-**September 18, 2019 starting from 00:01am Eastern until 11:59pm Eastern**
+Your assistance is requested testing a new version of the GENI Portal.
+During the Sept 18, 2019 maintenance window, we will bring up a new
+version of the GENI Portal for testing.  We encourage all GENI Users to
+try to login to the new GENI Portal during the Sept 18 maintenance
+window.  We are interested in hearing about both successful and
+unsuccessful logins.  In particular, we would appreciate if you send us
+( response@geni.net )  the following information for both successful and
+unsuccessful login attempts:
 
-We would appreciate if you try out your GENI Portal login during this time and report to us back if it worked or failed. We would  appreciate if you send us back the following information regardless of your login outcome 
-
-1. Name
-1. Email address
-1. University/ Institution you are associated with
-1. GENI Project Name
-1. Did the GENI Portal login work?
+     1. Your name
+     2. Your email address
+     3. Your University/Institution
+     4. The GENI Project Name you tried to log in to?
+     5. Were you successful or unsuccessful?
